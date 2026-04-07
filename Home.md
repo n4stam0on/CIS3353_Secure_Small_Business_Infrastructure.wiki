@@ -15,4 +15,4 @@ This wiki documents the deployment of a vulnerable network environment, attack d
 - [System Architecture] (#)
 - [Threat Demonstration] (#)
 - [Defense Implementation] (#)
-- [Cryptography Plan] (Cryptography-Plan)
+- [Cryptography Plan] (Cryptography Plan)
