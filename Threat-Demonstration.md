@@ -22,3 +22,23 @@ The scan confirms that the Ubuntu Server is exposing an HTTP service over `port 
 - Data can be intercepted in transit
 - The service is visible to an attacker on the network
 - The system is intentionally vulnerable for demonstration purposes
+
+## Packet Analysis
+
+Network traffic has been captured using Wireshark in order to observe communication between the client and the web server. The captured data has revealed that HTTP traffic is transmitted in plaintext
+
+### Observations
+
+- HTTP requests and responses were fully readable 
+- The GET request and host information were visible 
+- The webpage content was exposed in the captured traffics
+
+### Security Risks
+
+- Unencrypted HTTP traffic allows attackers to intercept data
+- Sensitive information can be viewed or modified during transmission
+- The system is vulnerable to man-in-the-middle attacks
+
+### Summary
+
+The analysis demonstrates that HTTP communication lacks encryption, making it insecure. This highlights the need for HTTPS to ensure confidentiality and integrity of transmitted data
