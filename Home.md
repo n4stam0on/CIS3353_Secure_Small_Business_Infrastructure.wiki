@@ -4,8 +4,8 @@ Welcome to the CIS3353_Secure_Legal_Firm wiki!
 
 ## Team Members
 - Nastassja Monreal
-- Nickolas Stringham
-- Shaleigh E. Neely
+- Nicholas Stringham
+- Shaleigh Neely
 
 ## Overview 
 This wiki documents the deployment of a vulnerable network environment, attack demonstrations, and future security improvements.
