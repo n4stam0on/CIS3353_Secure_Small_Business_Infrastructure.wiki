@@ -25,7 +25,7 @@ __Each phase of the project includes validation through scanning and packet anal
 
 ## Key Security Improvements 
 
-> Replaced **HTTP** with **HTTPS** to encrypt data in transit
-> Enforced **SSH** key-based authentication to prevent brute-force attacks
-> Implemented firewall rules to enforce network segmentation
-> Validated security controls using packet capture and vulnerability scanning
+- Replaced **HTTP** with **HTTPS** to encrypt data in transit
+- Enforced **SSH** key-based authentication to prevent brute-force attacks
+- Implemented firewall rules to enforce network segmentation
+- Validated security controls using packet capture and vulnerability scanning
