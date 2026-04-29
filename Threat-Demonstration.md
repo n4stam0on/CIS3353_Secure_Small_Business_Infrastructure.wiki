@@ -42,3 +42,11 @@ Network traffic has been captured using Wireshark in order to observe communicat
 ### Summary
 
 The analysis demonstrates that HTTP communication lacks encryption, making it insecure. This highlights the need for HTTPS to ensure confidentiality and integrity of transmitted data
+
+## Security Impact
+The exposure of HTTP traffic represents a significant security risk. Because the data is transmitted in plaintext, attackers can intercept and read sensitive information without needing advanced techniques. This compromises confidentiality and opens the possibility for man-in-the-middle attacks, where data can be altered during transmission.
+
+>This vulnerability demonstrates how even basic misconfigurations can lead to serious security issues.
+
+## Why This Matters
+Understanding this vulnerability is critical because it reflects real-world scenarios where systems are deployed without proper encryption. Many attacks rely on exploiting these types of weaknesses, making it essential to identify and remediate them early in the security process.
