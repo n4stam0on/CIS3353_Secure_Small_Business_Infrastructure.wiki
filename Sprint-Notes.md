@@ -26,3 +26,8 @@ This page is dedicated to document any sprint progress, tasks completed, and upd
 - [x] Verified connectivity to Ubuntu Server
 - [x] Performed Nmap reconnaissance scan
 - [x] Identified exposed HTTP service on port 80
+
+## Progress Summary
+Throughout the project, each user story contributed to building, attacking, and securing the network environment. Early stages focused on establishing infrastructure and identifying vulnerabilties, while later stages emphasized implementing security controls and validating their effectives
+
+This structured progression demonstrates a full security lifecycle, from initial exposure to final hardening and validation
