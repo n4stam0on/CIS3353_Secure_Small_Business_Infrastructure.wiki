@@ -16,6 +16,8 @@ This wiki documents the deployment of a vulnerable network environment, attack d
 - [[Threat Demonstration]]
 - [[Defense Implementation]]
 - [[Cryptography Plan]]
+- [[ Before vs. After Comparison]]
+- [[ Security Analysis]]
 
 ## Project Summary
 
